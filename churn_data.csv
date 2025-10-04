@@ -1,0 +1,7 @@
+CustomerID,AvgTimeSpent,EngagementScore,SubscriptionModel,Churned
+1,15,85,Premium,No
+2,2,20,Basic,Yes
+3,30,95,Premium,No
+4,5,35,Premium,Yes
+5,10,50,Basic,No
+6,7,40,Basic,Yes
